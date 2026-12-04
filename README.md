@@ -22,6 +22,21 @@ and do agents reproduce them as well? Data, code, frozen protocol and manuscript
 
 ![Medical minus other, reported practices](manuscript/figures/fig3.png)
 
+## PSE9 poster
+
+An earlier version of this study was accepted as a poster at the 9th Perspectives on Scientific Error workshop
+(PSE9, University of Copenhagen, 27-29 January 2027): *Well documented, rarely picked: medical AI papers under
+agentic reproduction*, Kondrateva, Kofler, Simkó, presented by Florian Kofler. The abstract text is in
+[icml-2026-repro/verdict_audit/PSE9_SUBMITTED.md](https://github.com/kondratevakate/icml-2026-repro/blob/master/verdict_audit/PSE9_SUBMITTED.md).
+
+The abstract reports the October 2026 analysis of 3,278 full texts; this repository and the manuscript use 3,787
+full texts after the full-text recovery step (Note 9-23). Where numbers differ, for example code released by other
+papers (46% in the abstract, 47% here), the manuscript is the current version.
+
+The companion poster, *From scarcity to abundance: when AI agents reproduce every paper, who decides who is right?*
+(how the challenge combined verdicts from many teams), is in
+[icml-2026-repro/verdict_audit/voters](https://github.com/kondratevakate/icml-2026-repro/tree/master/verdict_audit/voters).
+
 ## What the papers are about
 
 ![Topic by venue](manuscript/figures/fig_topics_venue.png)
